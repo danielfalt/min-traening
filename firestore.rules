@@ -42,6 +42,18 @@ service cloud.firestore {
         && d.createdAt == request.time;
     }
 
+    function kunReaktion() {
+      return request.resource.data.diff(resource.data).affectedKeys().hasOnly(['reactions'])
+        && request.resource.data.reactions.diff(resource.data.reactions).affectedKeys().hasOnly([mig()])
+        && (!(mig() in request.resource.data.reactions)
+          || request.resource.data.reactions[mig()] in ['fire', 'clap', 'strong', 'coffee', 'heart']);
+    }
+    // Ens egne beskeder, alt i klubben hvis man er ejer, og alt der er over 30 dage gammelt
+    function maaSlette(c) {
+      return medlem(c) && (resource.data.userId == mig() || ejer(c)
+        || resource.data.createdAt < request.time - duration.value(30, 'd'));
+    }
+
     match /clubs/{c} {
       allow get: if medlem(c);
       allow create: if request.auth != null && klubOk(request.resource.data) && request.resource.data.ownerId == mig();
@@ -66,12 +78,34 @@ service cloud.firestore {
         allow read: if medlem(c);
         allow create: if medlem(c) && a.matches(mig() + '_.+') && aktivitetOk(request.resource.data);
         // Det eneste, man kan aendre, er sin egen reaktion
-        allow update: if medlem(c)
-          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['reactions'])
-          && request.resource.data.reactions.diff(resource.data.reactions).affectedKeys().hasOnly([mig()])
-          && (!(mig() in request.resource.data.reactions)
-            || request.resource.data.reactions[mig()] in ['fire', 'clap', 'strong', 'coffee', 'heart']);
+        allow update: if medlem(c) && kunReaktion();
         allow delete: if medlem(c) && resource.data.userId == mig();
+      }
+
+      // Beskeder i feedet
+      match /posts/{p} {
+        allow read: if medlem(c);
+        allow create: if medlem(c) && p.matches(mig() + '_.+')
+          && request.resource.data.keys().hasOnly(['userId', 'text', 'ratio', 'reactions', 'createdAt'])
+          && request.resource.data.userId == mig()
+          && request.resource.data.text is string && request.resource.data.text.size() <= 300
+          && (request.resource.data.ratio == null || request.resource.data.ratio is number)
+          && (request.resource.data.text.size() > 0 || request.resource.data.ratio != null)
+          && request.resource.data.reactions is map && request.resource.data.reactions.size() == 0
+          && request.resource.data.createdAt == request.time;
+        allow update: if medlem(c) && kunReaktion();
+        allow delete: if maaSlette(c);
+      }
+
+      // Billeder hentes et ad gangen og kan ikke aendres
+      match /images/{p} {
+        allow get: if medlem(c);
+        allow create: if medlem(c) && p.matches(mig() + '_.+')
+          && request.resource.data.keys().hasOnly(['userId', 'data', 'createdAt'])
+          && request.resource.data.userId == mig()
+          && request.resource.data.data is string && request.resource.data.data.size() <= 450000
+          && request.resource.data.createdAt == request.time;
+        allow delete: if maaSlette(c);
       }
     }
 
