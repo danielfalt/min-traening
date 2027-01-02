@@ -1,5 +1,5 @@
 // Gør appen brugbar uden net. Nyeste udgave hentes først, ellers bruges den gemte
-const C='traening-4',F=['./','index.html','fb.js','manifest.webmanifest','ikon-180.png','ikon-192.png'];
+const C='traening-5',F=['./','index.html','fb.js','manifest.webmanifest','ikon-180.png','ikon-192.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET')return;
