@@ -18,7 +18,7 @@ const AL='ABCDEFGHJKMNPQRSTUVWXYZ23456789',kode=()=>{let o='';while(o.length<8)f
 const me=()=>auth.currentUser.uid,kd=(...p)=>doc(fs,'clubs',...p),ck=()=>doc(fs,'users',me(),'config','klub');
 // uden net svarer Firestore ikke, så giv op efter 12 sekunder
 const vent=p=>Promise.race([p,new Promise((_,n)=>setTimeout(()=>n({code:'unavailable'}),12000))]);
-const nyt=(m,code)=>({name:m.name,avatarId:m.avatarId,weeklyGoal:m.weeklyGoal,pause:null,joinedAt:serverTimestamp(),code});
+const nyt=(m,code)=>({name:m.name,avatarId:m.avatarId,face:m.face,head:m.head,weeklyGoal:m.weeklyGoal,pause:null,joinedAt:serverTimestamp(),code});
 const klub={
   async opret(navn,tz,m){const c=doc(collection(fs,'clubs')).id,k=kode(),b=writeBatch(fs);
     b.set(kd(c),{name:navn,ownerId:me(),tz,code:k,createdAt:serverTimestamp()});b.set(doc(fs,'invites',k),{clubId:c});
@@ -34,6 +34,7 @@ const klub={
   post:(c,id,v)=>v?setDoc(kd(c,'activities',id),{...v,endedAt:Timestamp.fromMillis(v.endedAt),createdAt:serverTimestamp()}):deleteDoc(kd(c,'activities',id)),
   reager:(c,id,r)=>updateDoc(kd(c,'activities',id),{['reactions.'+me()]:r??deleteField()}),
   medlem:(c,v)=>updateDoc(kd(c,'members',me()),v),
+  navn:(c,n)=>updateDoc(kd(c),{name:n}),
   fjern:(c,u)=>vent(deleteDoc(kd(c,'members',u))),
   // arving: nyt ejer-id, hvis ejeren går. sidste: luk klubben og dens kode
   async forlad(c,{arving,sidste,kode:k}={}){const b=writeBatch(fs);if(sidste){b.delete(doc(fs,'invites',k));b.delete(kd(c))}else if(arving)b.update(kd(c),{ownerId:arving});

@@ -19,9 +19,11 @@ service cloud.firestore {
         && d.code is string && d.code.matches('[A-Z2-9]{8}');
     }
     function medlemOk(d) {
-      return d.keys().hasOnly(['name', 'avatarId', 'weeklyGoal', 'pause', 'joinedAt', 'code'])
+      return d.keys().hasOnly(['name', 'avatarId', 'face', 'head', 'weeklyGoal', 'pause', 'joinedAt', 'code'])
         && d.name is string && d.name.size() >= 1 && d.name.size() <= 16
-        && d.avatarId is int && d.avatarId >= 0 && d.avatarId <= 7
+        && d.avatarId is int && d.avatarId >= 0 && d.avatarId <= 99
+        && d.get('face', 0) is int && d.get('face', 0) >= 0 && d.get('face', 0) <= 99
+        && d.get('head', 0) is int && d.get('head', 0) >= 0 && d.get('head', 0) <= 99
         && d.weeklyGoal is int && d.weeklyGoal >= 1 && d.weeklyGoal <= 6
         && (d.pause == null || (d.pause is string && d.pause.matches('[0-9]{4}-W[0-9]{2}')));
     }
@@ -56,7 +58,7 @@ service cloud.firestore {
           && request.resource.data.joinedAt == request.time
           && getAfter(/databases/$(database)/documents/invites/$(request.resource.data.code)).data.clubId == c;
         allow update: if request.auth != null && mig() == uid && medlemOk(request.resource.data)
-          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name', 'avatarId', 'weeklyGoal', 'pause']);
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name', 'avatarId', 'face', 'head', 'weeklyGoal', 'pause']);
         allow delete: if request.auth != null && (mig() == uid || ejer(c));
       }
 
