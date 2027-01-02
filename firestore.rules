@@ -5,5 +5,82 @@ service cloud.firestore {
     match /users/{uid}/{document=**} {
       allow read, write: if request.auth != null && request.auth.uid == uid;
     }
+
+    // ---------- Klub: kun medlemmer kan se noget
+    function mig() { return request.auth.uid; }
+    function klub(c) { return /databases/$(database)/documents/clubs/$(c); }
+    function medlem(c) { return request.auth != null && exists(/databases/$(database)/documents/clubs/$(c)/members/$(request.auth.uid)); }
+    function ejer(c) { return request.auth != null && get(klub(c)).data.ownerId == mig(); }
+
+    function klubOk(d) {
+      return d.keys().hasOnly(['name', 'ownerId', 'tz', 'code', 'createdAt'])
+        && d.name is string && d.name.size() >= 1 && d.name.size() <= 28
+        && d.tz is string && d.tz.size() <= 40
+        && d.code is string && d.code.matches('[A-Z2-9]{8}');
+    }
+    function medlemOk(d) {
+      return d.keys().hasOnly(['name', 'avatarId', 'weeklyGoal', 'pause', 'joinedAt', 'code'])
+        && d.name is string && d.name.size() >= 1 && d.name.size() <= 16
+        && d.avatarId is int && d.avatarId >= 0 && d.avatarId <= 7
+        && d.weeklyGoal is int && d.weeklyGoal >= 1 && d.weeklyGoal <= 6
+        && (d.pause == null || (d.pause is string && d.pause.matches('[0-9]{4}-W[0-9]{2}')));
+    }
+    // Ukendte felter afvises, saa kg, saet og oevelser aldrig kan havne her
+    function aktivitetOk(d) {
+      return d.keys().hasOnly(['schemaVersion', 'userId', 'activityType', 'durationMin', 'newRecord', 'endedAt', 'weekKey', 'commentKey', 'reactions', 'createdAt'])
+        && d.schemaVersion == 1 && d.userId == mig()
+        && (d.activityType == null || d.activityType in ['strength', 'run', 'yoga', 'pilates', 'walk', 'other'])
+        && (d.durationMin == null || (d.durationMin is int && d.durationMin >= 1 && d.durationMin <= 300))
+        && d.newRecord is bool
+        && (d.activityType != null || (d.durationMin == null && d.newRecord == false))
+        && d.endedAt is timestamp
+        && d.weekKey is string && d.weekKey.matches('[0-9]{4}-W[0-9]{2}')
+        && (d.commentKey == null || d.commentKey in ['goal_reached', 'back_after_break', 'third_this_week', 'new_record', 'first_ever'])
+        && d.reactions is map && d.reactions.size() == 0
+        && d.createdAt == request.time;
+    }
+
+    match /clubs/{c} {
+      allow get: if medlem(c);
+      allow create: if request.auth != null && klubOk(request.resource.data) && request.resource.data.ownerId == mig();
+      // Ejeren kan kun give klubben videre til et andet medlem
+      allow update: if request.auth != null && resource.data.ownerId == mig() && klubOk(request.resource.data)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name', 'ownerId'])
+        && exists(/databases/$(database)/documents/clubs/$(c)/members/$(request.resource.data.ownerId));
+      allow delete: if request.auth != null && resource.data.ownerId == mig();
+
+      match /members/{uid} {
+        allow read: if medlem(c);
+        // Kun med en gyldig kode til netop denne klub
+        allow create: if request.auth != null && mig() == uid && medlemOk(request.resource.data)
+          && request.resource.data.joinedAt == request.time
+          && getAfter(/databases/$(database)/documents/invites/$(request.resource.data.code)).data.clubId == c;
+        allow update: if request.auth != null && mig() == uid && medlemOk(request.resource.data)
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name', 'avatarId', 'weeklyGoal', 'pause']);
+        allow delete: if request.auth != null && (mig() == uid || ejer(c));
+      }
+
+      match /activities/{a} {
+        allow read: if medlem(c);
+        allow create: if medlem(c) && a.matches(mig() + '_.+') && aktivitetOk(request.resource.data);
+        // Det eneste, man kan aendre, er sin egen reaktion
+        allow update: if medlem(c)
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['reactions'])
+          && request.resource.data.reactions.diff(resource.data.reactions).affectedKeys().hasOnly([mig()])
+          && (!(mig() in request.resource.data.reactions)
+            || request.resource.data.reactions[mig()] in ['fire', 'clap', 'strong', 'coffee', 'heart']);
+        allow delete: if medlem(c) && resource.data.userId == mig();
+      }
+    }
+
+    // En kode kan slaas op, hvis man kender den, men aldrig vises som liste
+    match /invites/{kode} {
+      allow get: if request.auth != null;
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasOnly(['clubId'])
+        && getAfter(klub(request.resource.data.clubId)).data.ownerId == mig()
+        && getAfter(klub(request.resource.data.clubId)).data.code == kode;
+      allow delete: if request.auth != null && ejer(resource.data.clubId);
+    }
   }
 }

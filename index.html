@@ -67,6 +67,10 @@ h3{font-size:21px;margin:20px 0 4px}
 .kl{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:14px;color:var(--mut)}.kl span{display:flex;align-items:center;gap:7px}.kl i{width:14px;height:14px;border-radius:4px;background:var(--k)}.kl .md{width:20px;height:20px;border-radius:50%;background:#ffd166}
 #rk{position:fixed;left:50%;transform:translateX(-50%);top:calc(12px + env(safe-area-inset-top,0px));width:min(520px,calc(100% - 24px));z-index:7;display:flex;align-items:center;gap:14px;background:#7a351e;border:2px solid var(--red);border-radius:20px;padding:12px 16px;font-size:14px;animation:rk 1.1s ease-out}#rk .md{width:40px;height:40px}#rk .md svg{width:24px}#rk b{display:block;font-size:19px;font-weight:600;line-height:1.25}@keyframes rk{0%{background:#ff6a3d;opacity:0}25%{background:#ff6a3d;opacity:1}100%{background:#7a351e}}
 .vls{display:grid;gap:8px;margin-top:8px}.vl{display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 16px;border-radius:14px;background:var(--fld);color:var(--ink);text-decoration:none;font-weight:500}.vl small{display:block;font-size:14px;font-weight:400;opacity:.8}.vl svg{width:18px;flex:none;fill:var(--link)}.vl.top{background:var(--red);color:var(--on);font-weight:600}.vl.top svg{fill:var(--on)}
+.kav{width:46px;height:46px;flex:none;border-radius:50%;background:var(--fld);padding:5px}.kav4{display:flex;gap:10px}.kpg{height:16px;margin:10px 0 0}.kpg i{transition:width .6s}.kte{display:grid;grid-template-columns:repeat(4,1fr);gap:12px 6px;text-align:center;font-size:14px;line-height:1.35;margin-top:16px}.kte .kav{display:block;margin:0 auto 4px}.kte .mut{font-size:13px;display:block}.knm{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kwh{align-self:flex-start;font-size:14px}.kq{margin:10px 0 0;line-height:1.4}.kre{display:flex;gap:6px;margin-top:12px}.kre button{flex:1;padding:0}.kre small{font-size:14px;margin-left:4px}.kre [aria-pressed=true]{background:#5b2c1b;border-color:var(--red)}.kre button:disabled{opacity:.5}
+.kfl{display:block;margin:16px 0 6px;font-size:15px;color:var(--mut)}.kfl input{display:block;margin-top:6px;color:var(--ink);min-height:50px;padding-inline:14px}.kpk{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.kpk button{height:72px;padding:0;display:grid;place-items:center}.kpk .kav{width:58px;height:58px;background:none}.kpk [aria-pressed=true]{outline:3px solid var(--red);outline-offset:-1px}
+.khi{display:flex;gap:12px;align-items:flex-start;margin:16px 0 20px;cursor:pointer}.khi input{width:26px;height:26px;min-height:0;flex:none;margin:0;accent-color:var(--ok)}.kkod{font-size:20px;letter-spacing:.08em;user-select:all;-webkit-user-select:all}.big:disabled{opacity:.5}
 dialog{border:0;border-radius:24px;background:var(--soft);color:var(--ink);width:min(520px,calc(100% - 24px));max-height:88dvh;overflow:auto;padding:16px}dialog::backdrop{background:#000a}
 .map{display:flex;justify-content:center;gap:12px}.map svg{width:44%;max-width:170px}path.m0{fill:url(#g0)}path.x0{fill:#3f434c}path.h0{fill:#4a4e58}path.l3,path.m1{fill:url(#g1)}.map text{font:58px Lexend,sans-serif;fill:var(--mut)}.hb{fill:#2b2e35}.m0{fill:#50545e}.m1,.k1{fill:var(--mr);background:var(--mr)}.m2,.k2{fill:var(--my);background:var(--my)}
 .lg1{display:flex;gap:8px;align-items:center;margin:0 0 6px}.lg1 i{width:16px;height:16px;border-radius:4px;flex:none}
@@ -82,7 +86,16 @@ nav button svg{display:block;width:24px;height:24px;margin:0 auto 2px;fill:none;
 </style>
 <main class="w" id="m"></main>
 <dialog id="dg" aria-labelledby="dt"></dialog>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="rg" x2="0" y2="1"><stop stop-color="#a3a9b6"/><stop offset="1" stop-color="#737987"/></linearGradient><linearGradient id="ro" x2="0" y2="1"><stop stop-color="#ff8f64"/><stop offset="1" stop-color="#f4531f"/></linearGradient><linearGradient id="g0" x2="0" y2="1"><stop stop-color="#666b77"/><stop offset="1" stop-color="#4c505b"/></linearGradient><linearGradient id="g1" x2="0" y2="1"><stop stop-color="#ff8a5e"/><stop offset="1" stop-color="#f4531f"/></linearGradient></defs></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="rg" x2="0" y2="1"><stop stop-color="#a3a9b6"/><stop offset="1" stop-color="#737987"/></linearGradient><linearGradient id="ro" x2="0" y2="1"><stop stop-color="#ff8f64"/><stop offset="1" stop-color="#f4531f"/></linearGradient><linearGradient id="g0" x2="0" y2="1"><stop stop-color="#666b77"/><stop offset="1" stop-color="#4c505b"/></linearGradient><linearGradient id="g1" x2="0" y2="1"><stop stop-color="#ff8a5e"/><stop offset="1" stop-color="#f4531f"/></linearGradient><symbol id="avf" viewBox="0 0 48 48"><circle cx="19" cy="27" r="3.4" fill="#fff"/><circle cx="29" cy="27" r="3.4" fill="#fff"/><circle cx="19.600" cy="27.600" r="1.700" fill="#16181c"/><circle cx="29.600" cy="27.600" r="1.700" fill="#16181c"/><path d="M20 34q4 3 8 0" stroke="#16181c" stroke-width="2" fill="none" stroke-linecap="round"/></symbol>
+<symbol id="av0" viewBox="0 0 48 48"><path d="M15 17q-2-13 9-13t9 13" fill="none" stroke="#7d828f" stroke-width="5"/><circle cx="24" cy="29" r="16" fill="#ff6a3d"/><use href="#avf"/></symbol>
+<symbol id="av1" viewBox="0 0 48 48"><path d="M36 20h4q5 0 5 7t-9 8" fill="none" stroke="#f5f3ef" stroke-width="4"/><path d="M8 15h30l-2 24q-1 5-6 5H16q-5 0-6-5z" fill="#f5f3ef"/><path d="M9 15h28l-.5 5h-27z" fill="#7a4a2b"/><path d="M18 11q-3-3 0-7M27 11q-3-3 0-7" stroke="#a9acb4" stroke-width="2.500" fill="none" stroke-linecap="round"/><use href="#avf" x="-1" y="2"/></symbol>
+<symbol id="av2" viewBox="0 0 48 48"><path d="M20 44V12q0-8 6-8t6 8v32z" fill="#4fa866" transform="translate(-2 0)"/><path d="M18 30H12q-5 0-5-6v-5M30 26h6q5 0 5-6v-4" stroke="#4fa866" stroke-width="6" fill="none" stroke-linecap="round"/><rect x="12" y="38" width="24" height="8" rx="2" fill="#b9693f"/><use href="#avf" y="-6"/></symbol>
+<symbol id="av3" viewBox="0 0 48 48"><path d="M7 20Q4 6 24 6T41 20Q40 24 37 24V42H11V24Q8 24 7 20z" fill="#e0a35a"/><path d="M12 20Q10 11 24 11T36 20Q35 22 33 22V38H15V22Q13 22 12 20z" fill="#f6d9a4"/><use href="#avf" y="-1"/></symbol>
+<symbol id="av4" viewBox="0 0 48 48"><path d="M10 6q-1 22 14 32t20 0q2-3-2-3Q24 32 20 6q-5-3-10 0z" fill="#ffd166"/><path d="M10 6q5-3 10 0l-1-4h-7z" fill="#7a5a22"/><use href="#avf" x="-5" y="-6"/></symbol>
+<symbol id="av5" viewBox="0 0 48 48"><path d="M12 38q-9 0-9-9t9-9q2-11 13-11t13 10q8 1 8 10t-9 9z" fill="#9cc4ea"/><use href="#avf" y="-1"/></symbol>
+<symbol id="av6" viewBox="0 0 48 48"><path d="M14 4h17v22l9 8q4 5-1 9t-10 1L15 33q-1-1-1-4z" fill="#c86fae"/><path d="M14 4h17v7H14z" fill="#f5f3ef"/><use href="#avf" x="-2" y="-7"/></symbol>
+<symbol id="av7" viewBox="0 0 48 48"><path d="M6 22Q8 8 28 7q14 0 13 16l-1 5H6z" fill="#6e5b54"/><path d="M4 28h40v11H4z" fill="#8a746b"/><path d="M8 31h32v5H8z" fill="#f5f3ef"/><path d="M13 31v3M18 31v3M23 31v3M28 31v3M33 31v3" stroke="#16181c" stroke-width="2.400"/><path d="M9 39v6M39 39v6" stroke="#6e5b54" stroke-width="4"/><use href="#avf" y="-9"/></symbol>
+</defs></svg>
 <div id="ts" role="status" hidden></div>
 <script defer src="fb.js"></script>
 <div id="tm" hidden></div>
@@ -114,7 +127,7 @@ const MUS=[{"bryst": "Bryst", "ryg": "Ryg", "skuldre": "Skuldre", "triceps": "Tr
 const SL={2:[['bryst:pres','ryg:lodret','skuldre:pres','ryg:vandret','triceps','biceps','bryst:fly','skuldre:side'],['forlaar:pres','baglaar:curl','baller','laegge','mave','forlaar:straek','baglaar','forlaar']],3:[['bryst:pres','skuldre:pres','bryst:fly','skuldre:side','triceps','bryst','triceps','skuldre'],['ryg:lodret','ryg:vandret','biceps','skuldre:bag','ryg','biceps','ryg','ryg'],['forlaar:pres','baglaar:curl','forlaar:straek','laegge','mave','baller','baglaar','forlaar']]};
 // paslængde i minutter; antal øvelser regnes ud fra sæt og pause
 const LN={k:['20 min.',20],m:['40 min.',40],l:['60 min.',60]},MAX=8;
-const K='mintraening1',S={cfg:null,W:{},q:{},act:null,setup:null,blind:false,tab:'traen',day:null,sx:null};
+const K='mintraening1',S={cfg:null,W:{},q:{},act:null,setup:null,blind:false,kq:{},tab:'traen',day:null,sx:null};
 try{Object.assign(S,JSON.parse(localStorage.getItem(K)||'{}'))}catch{}
 S.tab='traen';S.day=S.len=S.ks=null;S.cm=0;
 let ready=false,late=false,noDb=false,conf=null,swap=null,all=false,saveBad=false,opened={},T=null,undoFn=null,tsT;
@@ -345,6 +358,7 @@ async function connect(){
   if(ny){clearTimeout(to);noDb=false;ready=true;return render()}
   if(!db){clearTimeout(to);noDb=true;ready=true;return render()}noDb=false;
   const bad=()=>{clearTimeout(to);noDb=true;ready=true;render()};
+  kopen();
   db.doc('config/main').onSnapshot(s=>{
     if(s.metadata.fromCache&&!s.exists)return;
     const d=s.exists?JSON.parse(JSON.stringify(s.data())):null;
@@ -358,7 +372,7 @@ async function connect(){
     for(const[p,v]of Object.entries(S.q))if(p.startsWith('workouts/')){const i=p.slice(9);if(v)o[i]=v;else delete o[i]}
     S.W=o;if(!S.act)dr=null;keep();soft()},bad);
 }
-addEventListener('online',()=>{if(noDb&&!db)connect();flush()});document.addEventListener('visibilitychange',()=>{if(!document.hidden)flush()});setInterval(()=>{if(Object.keys(S.q).length)flush()},30000);
+addEventListener('online',()=>{if(noDb&&!db)connect();flush();kflush()});document.addEventListener('visibilitychange',()=>{if(!document.hidden){flush();kflush();if(S.tab==='klub')soft()}});setInterval(()=>{if(Object.keys(S.q).length)flush();if(Object.keys(S.kq).length)kflush()},30000);
 
 // ---------- program
 function pick(slot,on,used){const[m,p]=slot.split(':'),c=lib().filter(e=>e.m===m&&on.includes(e.id)&&!used.includes(e.id));return(p&&c.find(e=>e.p===p))||c[0]}
@@ -640,7 +654,55 @@ const TX=[
 ["Dine træninger er nu gemt på din konto", "Your workouts are now saved to your account", "Dina träningar är nu sparade på ditt konto"],
 ["Ingen forbindelse. Prøv igen, når du er på nettet.", "No connection. Try again when you are online.", "Ingen anslutning. Försök igen när du är online."],
 ["Login lykkedes ikke. Prøv igen om lidt.", "Sign-in failed. Try again shortly.", "Inloggningen misslyckades. Försök igen om en stund."],
-["Vent, til alt er sendt, før du logger ud", "Wait until everything is sent before signing out", "Vänta tills allt har skickats innan du loggar ut"]
+["Vent, til alt er sendt, før du logger ud", "Wait until everything is sent before signing out", "Vänta tills allt har skickats innan du loggar ut"],
+// Klub
+["Klub", "Club", "Klubb"],
+["Jeres egen lille klub", "Your own little club", "Er egen lilla klubb"],
+["Følg hinandens pas, og nå et fælles mål hver uge. De andre ser aldrig dine kilo, sæt eller øvelser.", "Follow each other's workouts and reach a shared goal every week. The others never see your weights, sets or exercises.", "Följ varandras pass och nå ett gemensamt mål varje vecka. De andra ser aldrig dina kilon, set eller övningar."],
+["Jeg har en kode", "I have a code", "Jag har en kod"],
+["Opret en klub", "Create a club", "Skapa en klubb"],
+["Hvem er du?", "Who are you?", "Vem är du?"],
+["Klubbens navn", "Club name", "Klubbens namn"],
+["Invitationskode", "Invite code", "Inbjudningskod"],
+["Dit navn", "Your name", "Ditt namn"],
+["Din figur", "Your character", "Din figur"],
+["Dit mål, pas om ugen", "Your goal, workouts per week", "Ditt mål, pass per vecka"],
+["Klubbens mål er summen af alles mål.", "The club's goal is the sum of everyone's goals.", "Klubbens mål är summan av allas mål."],
+["Skjul, hvad jeg har trænet. De andre ser kun \"har trænet\".", "Hide what I trained. The others only see \"worked out\".", "Dölj vad jag har tränat. De andra ser bara \"har tränat\"."],
+["Kom med i klubben", "Join the club", "Gå med i klubben"],
+["Tilbage", "Back", "Tillbaka"],
+["Skriv dit navn", "Enter your name", "Skriv ditt namn"],
+["Skriv klubbens navn", "Enter the club's name", "Skriv klubbens namn"],
+["Koden er på 8 tegn", "The code has 8 characters", "Koden har 8 tecken"],
+["Koden passer ikke til nogen klub", "That code does not match any club", "Koden passar inte till någon klubb"],
+["Det lykkedes ikke. Prøv igen om lidt.", "That did not work. Try again shortly.", "Det gick inte. Försök igen om en stund."],
+["Henter klubben …", "Loading the club …", "Hämtar klubben …"],
+["Klubben kan ikke åbnes. Måske er du blevet fjernet, eller også er klubben lukket.", "The club cannot be opened. You may have been removed, or the club has closed.", "Klubben kan inte öppnas. Du kan ha tagits bort, eller så är klubben stängd."],
+["Start forfra med en ny klub", "Start over with a new club", "Börja om med en ny klubb"],
+["{0} af {1} pas i denne uge", "{0} of {1} workouts this week", "{0} av {1} pass den här veckan"],
+["{0} af {1}", "{0} of {1}", "{0} av {1}"],
+["Pause", "Paused", "Paus"],
+["Hele klubben holder pause i denne uge", "The whole club is paused this week", "Hela klubben har paus den här veckan"],
+["Ingen pas endnu. Afslut et pas under Træn, så dukker det op her.", "No workouts yet. Finish one under Train and it will show up here.", "Inga pass än. Avsluta ett pass under Träna så dyker det upp här."],
+["Har trænet", "Worked out", "Har tränat"],
+["{0}, {1} min.", "{0}, {1} min", "{0}, {1} min"],
+["I dag", "Today", "I dag"],
+["I går", "Yesterday", "I går"],
+["Tidligere medlem", "Former member", "Tidigare medlem"],
+["Inviter venner", "Invite friends", "Bjud in vänner"],
+["Koden er {0}", "The code is {0}", "Koden är {0}"],
+["Send invitation", "Send invitation", "Skicka inbjudan"],
+["Kom med i klubben \"{0}\".\n\n1. Åbn {2} i Safari.\n2. Tryk på Del, og vælg \"Føj til hjemmeskærm\".\n3. Åbn appen derfra, vælg Klub, og skriv koden {1}.", "Join the club \"{0}\".\n\n1. Open {2} in Safari.\n2. Tap Share and choose \"Add to Home Screen\".\n3. Open the app from there, choose Club and enter the code {1}.", "Gå med i klubben \"{0}\".\n\n1. Öppna {2} i Safari.\n2. Tryck på Dela och välj \"Lägg till på hemskärmen\".\n3. Öppna appen därifrån, välj Klubb och skriv koden {1}."],
+["Invitationen er kopieret", "Invitation copied", "Inbjudan är kopierad"],
+["Dig og klubben", "You and the club", "Du och klubben"],
+["Forlad klubben", "Leave the club", "Lämna klubben"],
+["Dine pas bliver stående hos de andre. Din egen træningslog bliver ikke rørt.", "Your workouts stay visible to the others. Your own training log is not touched.", "Dina pass ligger kvar hos de andra. Din egen träningslogg påverkas inte."],
+["Du er den sidste, så klubben bliver lukket. Din egen træningslog bliver ikke rørt.", "You are the last one, so the club will close. Your own training log is not touched.", "Du är den sista, så klubben stängs. Din egen träningslogg påverkas inte."],
+["Fjern {0}", "Remove {0}", "Ta bort {0}"],
+["{0} kan ikke længere se klubben, men kan komme med igen med koden.", "{0} can no longer see the club, but can rejoin with the code.", "{0} kan inte längre se klubben, men kan gå med igen med koden."],
+["Annuller", "Cancel", "Avbryt"],
+["Gem din konto med Google. Ellers mister du din plads i klubben, hvis du skifter telefon.", "Save your account with Google. Otherwise you lose your place in the club if you change phone.", "Spara ditt konto med Google. Annars förlorar du din plats i klubben om du byter telefon."],
+["Medlemmer", "Members", "Medlemmar"]
 ];
 const tw=(i,...a)=>TX[i][LG].replace(/\{(\d)\}/g,(_,k)=>a[k]);
 
@@ -660,6 +722,10 @@ function strip(){const k0=dk(mday(Date.now())),n=weeks()[k0]||0,g=goal(k0),st=st
   return`<button class="ws" id="ws" data-a="tab" data-v="kal"><b>${tw(196,n,g)}</b>${paus(k0)?`<em>${tw(209)}</em>`:st?`<em>${st} ${st===1?tw(59):tw(60)}</em>`:''}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>`}
 const PK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v2h4v3c0 2.8-1.9 4.6-4.4 5-.8 1.5-2 2.5-3.6 2.9V18h3.5v3h-9v-3H11v-2.1C9.4 15.5 8.2 14.5 7.4 13 4.9 12.6 3 10.8 3 8V5h4zM5 7v1c0 1.3.7 2.3 1.9 2.7A9 9 0 0 1 6.6 7zm14 0h-1.6a9 9 0 0 1-.3 3.7C18.3 10.3 19 9.3 19 8z"/></svg>';
 const V={
+klub(){const b=S.kb;$('ttl').textContent=S.kl&&b?.club?b.club.name:tw(229);$('sub').textContent='';$('hd').innerHTML='';
+  if(S.kl===null)return kstart();
+  if(kErr)return`<p style="padding-top:20px">${tw(250)}</p><button data-a="kgl" id="kgl">${tw(251)}</button>`;
+  return S.kl&&b?.club&&b.members?kfeed():`<p style="padding-top:20px">${noDb||late?tw(226):tw(249)}</p>`},
 kal(){const now=new Date(),bd=byDay(),c=weeks(),rc=recs(),st=streak(),k0=dk(mday(now)),td=dk(now),f=wl().at(-1),mo=x=>x.getFullYear()*12+x.getMonth(),lo=f?mo(new Date(f.at))-mo(now):0;
   S.cm=Math.max(lo,Math.min(1,S.cm||0));const m1=new Date(now.getFullYear(),now.getMonth()+S.cm,1),mm=m1.getMonth(),mn=m1.toLocaleDateString(LOC[LG],{month:'long',year:'numeric'});
   $('ttl').textContent=tw(195);$('sub').textContent=tw(202,S.cfg.week);$('hd').innerHTML='';
@@ -681,12 +747,12 @@ traen(){const a=A(),old=S.act&&new Date(a.start).toDateString()!==new Date().toD
   const row=(it,i)=>{const e=E(it.ex),k=dn(it),o=a.open===i,g=sugg(it.ex),l=g.l,un=e.u==='s'?tw(30):tw(31);
     const goal=tw(38,e.lo,e.hi,un.toLowerCase());
     const alt=swap===i?lib().filter(x=>x.m===e.m&&!a.items.some(y=>y.ex===x.id)).sort((x,y)=>S.cfg.on.includes(y.id)-S.cfg.on.includes(x.id)):[];
-    return`<section class="ex ${k>=it.sets.length?'done':''} ${S.act?o?'now':'sm':''}"><div class="exh"><button class="op" id="e${i}" data-a="open" data-v="${i}" aria-expanded="${o}">${o?'':ill(e.id)}<span style="flex:1"><b>${esc(e.n)}</b><span class="mut">${l?tw(32)+' '+esc(sx(e,best(e,l.i))):MU[e.m]||''}</span></span><span class="num cnt">${k}/${it.sets.length}</span></button><button class="ib" id="ti${i}" ${o?'hidden':''} data-a="info" data-v="${esc(e.id)}" aria-label="${tw(173,esc(e.n))}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.1"/></svg></button></div>${!o?'':`<div class="in">${S.act?forkl(e.id,'cmp'):forkl(e.id)+mere(e.id)+`<h3>${tw(194)}</h3>`}
-<p class="tip">${l?`${D(l.w.at)}: ${l.i.sets.map(s=>esc(sx(e,s))).join(', ')}. ${g.up?`<b style="display:inline;font-size:inherit">${e.u==='kg'&&e.inc?tw(34,f(g.sets[0].kg)):tw(35)}</b>`:e.u==='kg'?tw(36,e.lo,e.hi):goal}`:e.u==='kg'?tw(37,e.lo,e.hi):goal}</p>
-<div class="set" style="margin:0"><span></span><span class="lab">${e.u==='kg'?'Kg':tw(39)}</span><span class="lab">${un}</span><span class="lab">${tw(40)}</span></div>
+    return`<section class="ex ${k>=it.sets.length?'done':''} ${S.act?o?'now':'sm':''}"><div class="exh"><button class="op" id="e${i}" data-a="open" data-v="${i}" aria-expanded="${o}">${o?'':ill(e.id)}<span style="flex:1"><b>${esc(e.n)}</b><span class="mut">${l?tw(32)+' '+esc(sx(e,best(e,l.i))):MU[e.m]||''}</span></span><span class="num cnt">${k}/${it.sets.length}</span></button><button class="ib" id="ti${i}" ${o?'hidden':''} data-a="info" data-v="${esc(e.id)}" aria-label="${tw(173,esc(e.n))}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7v.1"/></svg></button></div>${!o?'':`<div class="in"><div class="set" style="margin:0"><span></span><span class="lab">${e.u==='kg'?'Kg':tw(39)}</span><span class="lab">${un}</span><span class="lab">${tw(40)}</span></div>
 ${it.sets.map((s,j)=>`<div class="set ${s.ok?'ok':''}"><span class="num">${j+1}</span><input id="k-${i}-${j}" data-i="kg" data-x="${i}" data-j="${j}" inputmode="decimal" autocomplete="off" value="${f(s.kg)}" aria-label="Kg, ${tw(41)} ${j+1}"><input id="r-${i}-${j}" data-i="reps" data-x="${i}" data-j="${j}" inputmode="numeric" autocomplete="off" value="${f(s.reps)}" aria-label="${un}, ${tw(42)} ${j+1}"><button class="ck" id="c-${i}-${j}" data-a="ck" data-x="${i}" data-j="${j}" aria-pressed="${!!s.ok}" aria-label="${tw(43,j+1)}">${CK}</button></div>`).join('')}
 <div class="act">${e.inc?`<button id="dn${i}" data-a="step" data-x="${i}" data-v="-1">− ${f(e.inc)} kg</button><button id="up${i}" data-a="step" data-x="${i}" data-v="1">+ ${f(e.inc)} kg</button>`:''}<button id="as${i}" data-a="addset" data-x="${i}">+ ${tw(44)}</button>${it.sets.length>1?`<button id="rs${i}" data-a="rmset" data-x="${i}">− ${tw(45)}</button>`:''}${k?'':`<button id="sw${i}" data-a="swap" data-v="${i}" aria-expanded="${swap===i}">${tw(46)}</button>`}</div>
-${swap===i?(alt.length?`<div class="act">${alt.map(x=>`<button data-a="sw2" data-x="${i}" data-v="${esc(x.id)}">${ill(x.id,'sm')}${esc(x.n)}</button>`).join('')}</div><p class="mut" style="margin:8px 0 0">${tw(47)}</p>`:`<p class="mut" style="margin:10px 0 0">${tw(48,(MU[e.m]||'').toLowerCase())}</p>`)+`<button class="txt" id="gn${i}" data-a="gone" data-x="${i}">${tw(176)}</button>`:''}${S.act?mere(e.id):''}</div>`}</section>`};
+${swap===i?(alt.length?`<div class="act">${alt.map(x=>`<button data-a="sw2" data-x="${i}" data-v="${esc(x.id)}">${ill(x.id,'sm')}${esc(x.n)}</button>`).join('')}</div><p class="mut" style="margin:8px 0 0">${tw(47)}</p>`:`<p class="mut" style="margin:10px 0 0">${tw(48,(MU[e.m]||'').toLowerCase())}</p>`)+`<button class="txt" id="gn${i}" data-a="gone" data-x="${i}">${tw(176)}</button>`:''}
+<p class="tip" style="margin-top:16px">${l?`${D(l.w.at)}: ${l.i.sets.map(s=>esc(sx(e,s))).join(', ')}. ${g.up?`<b style="display:inline;font-size:inherit">${e.u==='kg'&&e.inc?tw(34,f(g.sets[0].kg)):tw(35)}</b>`:e.u==='kg'?tw(36,e.lo,e.hi):goal}`:e.u==='kg'?tw(37,e.lo,e.hi):goal}</p>
+${forkl(e.id,S.act?'cmp':'')}${mere(e.id)}</div>`}</section>`};
   const all=a.items.map((it,i)=>({i,h:row(it,i),d:dn(it)>=it.sets.length})),left=nxt(),grp=(t,l)=>l.length?`<h2>${t}</h2>`+l.map(x=>x.h).join(''):'';
   // under træning: én øvelse stort, resten foldet sammen nedenunder
   return(S.act?all.filter(x=>x.i===a.open).map(x=>x.h).join('')+grp(tw(177),all.filter(x=>x.i!==a.open&&!x.d))+grp(tw(178),all.filter(x=>x.i!==a.open&&x.d)):all.map(x=>x.h).join(''))+
@@ -726,9 +792,9 @@ prog(){const c=S.cfg;$('ttl').textContent='Program';$('sub').textContent=tw(98)+
 <p class="mut">${tw(102,c.week,f(Math.round(c.week/c.split*10)/10))}</p>
 <b>${tw(103)}</b>${seg('week',c.week,[2,3,4,5,6].map(n=>[n,n]))}<b>${tw(104)}</b>${c.lens.map((l,i)=>`<div class="ln"><span>${tw(105)} ${i+1}</span><div class="seg">${Object.entries(LN).map(([k,[n]])=>`<button id="ln${i}${k}" data-a="lens" data-d="${i}" data-v="${k}" aria-pressed="${k===l}">${n}</button>`).join('')}</div></div>`).join('')}
 <p class="mut" style="margin-top:8px">${tw(106,...['k','m','l'].map(cnt))} ${c.split===2&&c.week===4&&c.lens[0]===c.lens[2]&&c.lens[1]===c.lens[3]&&c.lens[0]!==c.lens[1]?'<b>'+tw(107)+'</b>':tw(108)}</p><b>${tw(109)}</b>${seg('sets',c.sets,[2,3,4].map(n=>[n,n]))}<b>${tw(110)}</b>${seg('rest',c.rest,[60,90,120,150].map(n=>[n,n+' s']))}<b>${tw(111)}</b>${seg('voice',c.voice!==false,[ [true,tw(112)],[false,tw(113)] ])}<p style="margin-top:-6px"><button data-a="prov" id="prov">${tw(114)}</button></p><b>${tw(115)}</b>${sprog()}<p style="margin-top:-6px"><button data-a="tur" id="tur">${tw(190)}</button></p>${konto()}
+<details data-w="eq" style="margin-top:28px" ${opened.eq?'open':''}><summary id="eqs">${tw(214)} <span class="mut" style="font-weight:400">${tw(127,c.on.length)}</span></summary><p class="mut">${tw(129)}</p>${eqList(c.on)}</details>
 ${DN[c.split].map((n,d)=>{const p=pd(c.split,d),rk=rank(p,c.split,d),nk=cnt('k'),nm=cnt('m'),nl=cnt('l'),cut=id=>{const i=rk.indexOf(id);return i<nk?tw(116):i<nm?tw(117):i<nl?tw(118):tw(119)},fr=lib().filter(e=>c.on.includes(e.id)&&!p.includes(e.id));return`<h2>${n}</h2>${d?'':`<p class="mut" style="margin:0">${tw(120)}</p>`}${p.map((id,i)=>`<div class="pl"><button class="nm" data-a="info" data-v="${esc(id)}" id="pi${d}-${i}">${ill(id,'sm')}<span>${esc(E(id).n)}<small>${cut(id)}</small></span></button><button data-a="mv" data-d="${d}" data-v="${i}" ${i?'':'disabled style="opacity:.3"'} aria-label="${tw(121,esc(E(id).n))}">↑</button><button data-a="rm" data-d="${d}" data-v="${i}" aria-label="${tw(122,esc(E(id).n))}">×</button></div>`).join('')}${fr.length?`<select data-add="${d}" id="ad${d}" aria-label="${tw(123,n)}" style="margin-top:10px"><option value="">${tw(124)}</option>${Object.keys(MU).map(m=>{const o=fr.filter(e=>e.m===m);return o.length?`<optgroup label="${MU[m]}">${o.map(e=>`<option value="${esc(e.id)}">${esc(e.n)}</option>`).join('')}</optgroup>`:''}).join('')}</select>`:''}`}).join('')}
-<div style="margin-top:28px"><button data-a="regen" id="regen">${tw(125)}</button></div>`},
-udst(){$('ttl').textContent=tw(126);$('sub').textContent=tw(127,S.cfg.on.length);$('hd').innerHTML='';return`<p style="padding-top:18px;margin:0">${tw(129)}</p>`+eqList(S.cfg.on)}
+<div style="margin-top:28px"><button data-a="regen" id="regen">${tw(125)}</button></div>`}
 };
 const ios=/iPhone|iPad/.test(navigator.userAgent)&&!navigator.standalone;
 function konto(){const u=window.FB?.bruger();return`<h2>${tw(217)}</h2>${u?.gemt?`<p class="mut">${tw(218,esc(u.mail))}</p><button data-a="kud" id="kud">${tw(219)}</button>`:`<p class="mut">${tw(220)}</p><button data-a="kind" id="kind">${tw(221)}</button>`}`}
@@ -740,7 +806,7 @@ function setup(){S.setup??={on:L.filter(e=>e.on).map(e=>e.id),custom:[]};const q
 function stat(){const n=Object.keys(S.q).length;let s=$('sv');if(!s)return;s.textContent=noDb?tw(139):n&&(saveBad||late)?tw(140):''}
 function render(){
   const id=document.activeElement?.id,isIn=/INPUT|SELECT/.test(document.activeElement?.tagName||'');
-  $('nv').innerHTML=S.cfg?[['traen',tw(141),'M3 9v6M6.5 6v12M17.5 6v12M21 9v6M6.5 12h11'],['kal',tw(195),'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4'],['frem',tw(142),'M5 20v-7M12 20V5M19 20v-11'],['prog','Program','M9 6h11M9 12h11M9 18h11M4 6h.1M4 12h.1M4 18h.1'],['udst',tw(214),'M4 7h9M19 7h1M4 17h1M11 17h9M16 4.5v5M8 14.5v5']].map(([k,t,p])=>`<button id="n-${k}" data-a="tab" data-v="${k}" ${S.tab===k?'aria-current="page"':''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${p}"/></svg>${t}</button>`).join(''):'';$('nv').hidden=!S.cfg;
+  $('nv').innerHTML=S.cfg?[['traen',tw(141),'M3 9v6M6.5 6v12M17.5 6v12M21 9v6M6.5 12h11'],['klub',tw(229),'M8 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2 20q0-6 6-6t6 6M16 4.5a3.5 3.5 0 0 1 0 6.5M18 14.500q4 1 4 5.500'],['kal',tw(195),'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4'],['frem',tw(142),'M5 20v-7M12 20V5M19 20v-11'],['prog','Program','M9 6h11M9 12h11M9 18h11M4 6h.1M4 12h.1M4 18h.1']].map(([k,t,p])=>`<button id="n-${k}" data-a="tab" data-v="${k}" ${S.tab===k?'aria-current="page"':''}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${p}"/></svg>${t}</button>`).join(''):'';$('nv').hidden=!S.cfg;
   let h;if(S.cfg)h=V[S.tab]();else if(ready||late)h=(late&&!ready?`<p class="tip" style="margin-top:16px">${tw(144)}</p>`:'')+setup();else{$('ttl').textContent=document.title;$('sub').textContent=tw(145);h=''};
   $('m').innerHTML=h+'<p class="mut" id="sv" style="margin-top:20px"></p>';stat();if(!isIn&&id)$(id)?.focus({preventScroll:true});chart();tick();keep();lab3();step();
   if(TR<0&&ready&&S.cfg&&!S.cfg.tour&&S.tab==='traen'&&!S.act&&A().items.length)TR=0;tour()}
@@ -749,6 +815,69 @@ function chart(){const v=$('ch');if(!v)return;const e=E(S.sx),p=wl().filter(x=>x
   const gl=[...new Set([r(lo),r((lo+hi)/2),r(hi)])];
   v.innerHTML=gl.map(y=>`<line x1="44" x2="${W}" y1="${Y(y)}" y2="${Y(y)}" stroke="var(--line)"/><text x="0" y="${Y(y)+5}">${y}${e.u==='kg'?' kg':''}</text>`).join('')+`<path d="M${p.map(o=>X(o.at)+' '+Y(o.y)).join('L')}" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linejoin="round"/>`+p.map(o=>`<circle cx="${X(o.at)}" cy="${Y(o.y)}" r="${p.length>40?2:4.5}" fill="var(--blue)"><title>${D(o.at)}: ${esc(sx(e,o.s))}</title></circle>`).join('')+`<text x="44" y="200">${D(t0)}</text><text x="${W}" y="200" text-anchor="end">${D(t1)}</text>`}
 let rw=innerWidth;addEventListener('resize',()=>{if(innerWidth!==rw){rw=innerWidth;chart()}});
+
+// ---------- Klub: får kun besked om, at et pas er slut. Aldrig kg, sæt eller øvelser
+const KTY={"strength": ["Styrketræning", "Strength training", "Styrketräning"], "run": ["Løb", "Run", "Löpning"], "yoga": ["Yoga", "Yoga", "Yoga"], "pilates": ["Pilates", "Pilates", "Pilates"], "walk": ["Gåtur", "Walk", "Promenad"], "other": ["Træning", "Workout", "Träning"]},KC={"goal_reached": [["Målet er nået. Det var faktisk ikke helt dårligt.", "Goal reached. That was actually not entirely bad.", "Målet är nått. Det var faktiskt inte helt dåligt."], ["Ugens mål er i hus. Ingen ved, hvad vi gør nu.", "This week's goal is done. Nobody knows what we do now.", "Veckans mål är i hamn. Ingen vet vad vi gör nu."]], "back_after_break": [["Vi lader, som om pausen ikke skete.", "We will pretend the break never happened.", "Vi låtsas att pausen aldrig hände."]], "third_this_week": [["Tredje pas i denne uge. Du er ved at blive en vane.", "Third workout this week. You are becoming a habit.", "Tredje passet den här veckan. Du håller på att bli en vana."], ["Tre pas på en uge. Det begynder at ligne en plan.", "Three workouts in a week. It is starting to look like a plan.", "Tre pass på en vecka. Det börjar likna en plan."], ["Tredje gang i denne uge. Receptionen er begyndt at nikke.", "Third time this week. The front desk has started nodding.", "Tredje gången den här veckan. Receptionen har börjat nicka."]], "new_record": [["Ny rekord. Vægtene har bedt om et møde.", "New record. The weights have asked for a meeting.", "Nytt rekord. Vikterna har bett om ett möte."], ["Ny rekord. Den gamle har fået besked.", "New record. The old one has been notified.", "Nytt rekord. Det gamla har fått besked."], ["Ny rekord. Vi prøver at se uimponerede ud.", "New record. We are trying to look unimpressed.", "Nytt rekord. Vi försöker se oimponerade ut."]], "first_ever": [["Første pas i klubben. Nu er der vidner.", "First workout in the club. Now there are witnesses.", "Första passet i klubben. Nu finns det vittnen."]], "hemmelig": [["Ingen detaljer. Vi gætter på stoleyoga.", "No details. We are guessing chair yoga.", "Inga detaljer. Vi gissar på stolsyoga."], ["Vi spørger ikke. Men vi snakker om det.", "We will not ask. But we will talk about it.", "Vi frågar inte. Men vi pratar om det."]], "mangler": [["{0} har ikke trænet i denne uge. Vi har hængt et billede op i receptionen.", "{0} has not trained this week. We have put a picture up at the front desk.", "{0} har inte tränat den här veckan. Vi har satt upp en bild i receptionen."], ["{0} mangler stadig i denne uge. Sofaen nægter at udtale sig.", "{0} is still missing this week. The sofa declines to comment.", "{0} saknas fortfarande den här veckan. Soffan vägrar uttala sig."], ["Efterlyst: {0}. Sidst set på vej mod køleskabet.", "Wanted: {0}. Last seen heading for the fridge.", "Efterlyst: {0}. Sågs senast på väg mot kylskåpet."]]};
+const KR=[['fire','🔥',['Ild','Fire','Eld']],['clap','👏',['Klap','Clap','Applåd']],['strong','💪',['Stærk','Strong','Stark']],['coffee','☕',['Kaffe','Coffee','Kaffe']],['heart','❤️',['Hjerte','Heart','Hjärta']]];
+const KA=[['Kettlebell','Kettlebell','Kettlebell'],['Kaffekop','Coffee cup','Kaffekopp'],['Kaktus','Cactus','Kaktus'],['Toast','Toast','Toast'],['Banan','Banana','Banan'],['Sky','Cloud','Moln'],['Sok','Sock','Strumpa'],['Flygel','Grand piano','Flygel']];
+const KF={m:'',club:'',code:'',name:'',av:0,goal:0,hide:false};
+let kStop=null,kId=null,kErr=false,kBusy=false,kWait=false,kPs;
+const kav=(n,c='')=>`<svg class="kav ${c}" aria-hidden="true"><use href="#av${+n||0}"/></svg>`;
+const khash=s=>{let n=7;for(const c of s)n=(n*31+c.charCodeAt(0))>>>0;return n};
+const kline=(k,id,...a)=>{const l=KC[k];return l?l[khash(id)%l.length][LG].replace(/\{(\d)\}/g,(_,i)=>a[i]):''};
+// ISO-uge i klubbens tidszone, så alle skifter uge samtidig
+function wkey(t){let y;try{y=new Date(t).toLocaleDateString('sv-SE',{timeZone:S.kb?.club?.tz})}catch{y=dk(t)}
+  const d=new Date(y+'T12:00Z');d.setUTCDate(d.getUTCDate()+3-(d.getUTCDay()+6)%7);return d.getUTCFullYear()+'-W'+String(1+Math.floor((d-Date.UTC(d.getUTCFullYear(),0,1))/6048e5)).padStart(2,'0')}
+// det hentede plus det, der endnu ikke er sendt
+function kacts(){const b=S.kb,o=new Map((b?.acts||[]).map(a=>[a.id,a]));for(const[p,v]of Object.entries(S.kq)){const i=p.indexOf('/');if(p.slice(0,i)!==b?.id)continue;const id=p.slice(i+1);v?o.has(id)||o.set(id,{...v,id}):o.delete(id)}return[...o.values()].sort((a,b)=>b.endedAt-a.endedAt)}
+const kgoal=w=>Object.values(S.kb.members).reduce((a,m)=>a+(m.pause===w?0:m.weeklyGoal),0);
+function toClub(w,rec){const b=S.kb,k=S.kl;if(!k||!b?.club||!b.members?.[b.me])return;
+  const id=b.me+'_'+w.id,h=!!k.hide,d=Math.max(1,Math.round((w.end-w.at)/6e4)),wk=wkey(w.end),all=kacts().filter(a=>a.id!==id),my=all.filter(a=>a.userId===b.me);
+  const c=all.filter(a=>a.weekKey===wk).length+1===kgoal(wk)?'goal_reached':my.length&&w.end-my[0].endedAt>=864e6?'back_after_break':my.filter(a=>a.weekKey===wk).length===2?'third_this_week':rec&&!h?'new_record':my.length?null:'first_ever';
+  kput(id,{schemaVersion:1,userId:b.me,activityType:h?null:'strength',durationMin:h||d>180?null:d,newRecord:!h&&!!rec,endedAt:w.end,weekKey:wk,commentKey:c,reactions:{}})}
+function kput(id,v){S.kq[S.kb.id+'/'+id]=v;keep();kflush()}
+// fjerner passet fra klubben og giver en funktion, der lægger det tilbage
+function kdel(wid){const b=S.kb;if(!b?.me)return()=>{};const id=b.me+'_'+wid,a=kacts().find(x=>x.id===id);if(!a)return()=>{};kput(id,null);const{id:_,...v}=a;return()=>kput(id,{...v,reactions:{}})}
+// egen kø: fejler klubben, bliver træningen stadig gemt
+async function kflush(){if(kBusy||!db||!window.FB?.klub)return;kBusy=true;
+  try{for(;;){const p=Object.keys(S.kq)[0];if(!p)break;const s=JSON.stringify(S.kq[p]),i=p.indexOf('/');
+    try{await FB.klub.post(p.slice(0,i),p.slice(i+1),JSON.parse(s))}catch(e){if(!/permission-denied|invalid-argument|not-found/.test(e?.code||''))throw e}
+    if(JSON.stringify(S.kq[p])===s)delete S.kq[p];keep()}}catch{}kBusy=false}
+const kdraw=()=>{keep();if(S.tab==='klub')soft()};
+function kstop(){kStop?.();kStop=kId=null;S.kb=null}
+function kopen(){if(!window.FB?.klub)return;db.doc('config/klub').onSnapshot(s=>{if(s.metadata.fromCache&&!s.exists)return;
+  S.kl=s.exists?{clubId:s.data().clubId,hide:!!s.data().hide}:null;if(!S.kl){kstop();kErr=false}else if(!s.metadata.hasPendingWrites)klyt(S.kl.clubId);kdraw()},()=>{})}
+function klyt(c){if(kId===c)return;kStop?.();kId=c;kErr=false;kPs=undefined;const me=FB.bruger().id;if(S.kb?.id!==c||S.kb.me!==me)S.kb={id:c,me};
+  kStop=FB.klub.lyt(c,(k,v)=>{if(kId!==c)return;S.kb[k]=v;if(k==='members')kpause();kdraw();kflush()},()=>{if(kId!==c)return;kstop();kErr=true;kdraw()})}
+// en uge på pause i kalenderen tæller ikke med i klubbens mål
+function kpause(){const b=S.kb,m=b?.members?.[b.me];if(!m||!S.cfg||!b.club)return;const w=paus(dk(mday(Date.now())))?wkey(Date.now()):null;if((m.pause??null)===w||kPs===w)return;kPs=w;kset({pause:w},1)}
+function kset(v,q){FB.klub.medlem(S.kb.id,v).catch(()=>{if(!q)toast(tw(248))})}
+const kwhen=t=>{const n=Math.round((new Date(dk(Date.now())+'T12:00')-new Date(dk(t)+'T12:00'))/864e5);return n<=0?tw(259):n===1?tw(260):D(t,n<7?{weekday:'long'}:undefined)};
+const kpick=(a,v)=>`<div class="kpk" role="group" aria-label="${tw(238)}">${KA.map((n,i)=>`<button id="${a}${i}" data-a="${a}" data-v="${i}" aria-label="${n[LG]}" aria-pressed="${v===i}">${kav(i)}</button>`).join('')}</div>`;
+const kinp=(k,t,v,x='')=>`<label class="kfl" for="kf${k}">${t}<input id="kf${k}" data-k="${k}" value="${esc(v)}" autocomplete="off" ${x}></label>`;
+const kchk=v=>`<label class="khi"><input type="checkbox" id="kfhide" data-k="hide" ${v?'checked':''}><span>${tw(241)}</span></label>`;
+function kstart(){if(!KF.m)return`<section class="card"><div class="kav4">${[0,2,5,7].map(i=>kav(i)).join('')}</div><h2 style="margin:14px 0 8px">${tw(230)}</h2><p>${tw(231)}</p><button class="big" data-a="km" data-v="kode" id="kmkode">${tw(232)}</button><button data-a="km" data-v="ny" id="kmny" style="width:100%;min-height:54px;margin-top:10px">${tw(233)}</button></section>`;
+  const ny=KF.m==='ny';KF.goal||=S.cfg.week;
+  return`<section class="card"><h2 style="margin:0">${tw(234)}</h2>${ny?kinp('club',tw(235),KF.club,'maxlength="28"'):kinp('code',tw(236),KF.code,'maxlength="12" autocapitalize="characters" autocorrect="off" spellcheck="false"')}${kinp('name',tw(237),KF.name,'maxlength="16"')}
+<p class="kfl">${tw(238)}</p>${kpick('kav',KF.av)}<p class="kfl">${tw(239)}</p>${seg('kgo',KF.goal,[1,2,3,4,5,6].map(n=>[n,n]))}<p class="mut" style="margin-top:-6px">${tw(240)}</p>${kchk(KF.hide)}
+<button class="big" data-a="kgem" id="kgem" ${kWait?'disabled':''}>${tw(ny?233:242)}</button><p style="text-align:center;margin:8px 0 0"><button class="txt" data-a="km" data-v="" id="kmb">${tw(243)}</button></p></section>`}
+function kfeed(){const b=S.kb,wk=wkey(Date.now()),ac=kacts(),ms=Object.entries(b.members).sort((x,y)=>(x[1].joinedAt??1e15)-(y[1].joinedAt??1e15)),nw=u=>ac.filter(a=>a.weekKey===wk&&a.userId===u).length,n=ac.filter(a=>a.weekKey===wk).length,g=kgoal(wk),me=b.members[b.me],ow=b.club.ownerId===b.me;
+  const late=(new Date().getDay()+6)%7>=3,miss=late?ms.filter(([u,m])=>!nw(u)&&m.pause!==wk&&m.joinedAt&&wkey(m.joinedAt)!==wk):[];
+  return`<section class="card"><b class="kb">${g?tw(252,n,g):tw(255)}</b><div class="pg kpg" role="img" aria-label="${g?Math.min(100,Math.round(n/g*100)):100} %"><i style="width:${g?Math.min(100,n/g*100):100}%"></i></div>
+<div class="kte">${ms.map(([u,m])=>`<div>${kav(m.avatarId)}<span class="knm">${esc(m.name)}</span><span class="mut">${m.pause===wk?tw(254):tw(253,nw(u),m.weeklyGoal)}</span></div>`).join('')}</div></section>
+${ms.length<2?`<section class="card"><b class="kb">${tw(262)}</b><p style="margin:6px 0 12px">${tw(263,`<b class="kkod">${esc(b.club.code)}</b>`)}</p><button class="big" data-a="kdel" id="kdel1">${tw(264)}</button></section>`:''}
+${FB.bruger()?.gemt===false?`<section class="card"><p>${tw(274)}</p><button data-a="kind" id="kind">${tw(221)}</button></section>`:''}
+${miss.map(([u,m])=>`<section class="card row">${kav(m.avatarId)}<span>${kline('mangler',u+wk,esc(m.name))}</span></section>`).join('')}
+${ac.slice(0,20).map(a=>{const m=b.members[a.userId],t=KTY[a.activityType]?.[LG],c=a.commentKey?kline(a.commentKey,a.id):a.activityType?'':kline('hemmelig',a.id),rs=Object.values(a.reactions||{}),my=a.reactions?.[b.me],q=S.kq[b.id+'/'+a.id];
+  return`<article class="card"><div class="row">${m?kav(m.avatarId):'<span class="kav"></span>'}<div class="g"><b>${m?esc(m.name):tw(261)}</b><br><span class="mut">${!t?tw(257):a.durationMin?tw(258,t,a.durationMin):t}</span></div><span class="mut kwh">${kwhen(a.endedAt)}</span></div>${c?`<p class="kq">${c}</p>`:''}<div class="kre">${KR.map(([k,e,l])=>{const n=rs.filter(x=>x===k).length;return`<button id="kr${esc(a.id)}${k}" data-a="kre" data-v="${esc(a.id)}" data-r="${k}" ${q?'disabled':''} aria-pressed="${my===k}" aria-label="${l[LG]}, ${n}">${e}${n?`<small>${n}</small>`:''}</button>`}).join('')}</div></article>`}).join('')||`<p style="padding-top:20px">${tw(256)}</p>`}
+<details data-w="klub" style="margin-top:24px" ${opened.klub?'open':''}><summary>${tw(267)}</summary>${me?`${kinp('mname',tw(237),me.name,'maxlength="16"')}<p class="kfl">${tw(238)}</p>${kpick('kma',me.avatarId)}<p class="kfl">${tw(239)}</p>${seg('kmg',me.weeklyGoal,[1,2,3,4,5,6].map(n=>[n,n]))}`:''}
+<label class="khi"><input type="checkbox" id="kfmhide" data-k="mhide" ${S.kl?.hide?'checked':''}><span>${tw(241)}</span></label>
+${ms.length>1?`<p style="margin:0 0 12px">${tw(263,`<b class="kkod">${esc(b.club.code)}</b>`)}</p><button data-a="kdel" id="kdel2">${tw(264)}</button>`:''}
+${ow&&ms.length>1?`<p class="kfl">${tw(275)}</p>${ms.filter(([u])=>u!==b.me).map(([u,m])=>`<div class="pl">${kav(m.avatarId)}<span>${esc(m.name)}</span><button data-a="kfj" data-v="${esc(u)}" id="kfj${esc(u)}" aria-label="${tw(271,esc(m.name))}">×</button></div>`).join('')}`:''}
+<p style="margin:16px 0"><button class="txt" data-a="kfo" id="kfo">${tw(268)}</button></p></details>`}
+// spørg, før noget slettes
+let kYes=null;function kask(t,p,y,fn){kYes=fn;$('dg').innerHTML=`<h2 id="dt" style="margin:0 0 10px">${t}</h2><p>${p}</p><div class="act"><button data-a="kja" id="kja" style="background:var(--red);color:var(--on);font-weight:600">${y}</button><button data-a="luk" id="luk">${tw(273)}</button></div>`;$('dg').showModal()}
+const kfejl=e=>toast(tw(e?.code==='kode'?247:/unavailable|network/.test(e?.code||'')?226:248));
 
 // ---------- handlinger
 let rkT;function rekord(e,s,b){const o=$('rk');o.innerHTML=`<i class="md">${PK}</i><span><b>${esc(tw(212,sx(e,s)))}</b>${esc(e.n)}. ${esc(tw(213,sx(e,b)))}</span>`;o.hidden=false;clearTimeout(rkT);rkT=setTimeout(()=>o.hidden=true,4500)}
@@ -789,18 +918,31 @@ setInterval(tick,500);
 const cfgUndo=(t,fn)=>{const o=JSON.stringify(S.cfg);fn();dr=null;saveCfg();render();toast(t,()=>{S.cfg=JSON.parse(o);dr=null;saveCfg();render()})};
 function eqSet(id,on){const c=S.cfg||S.setup;c.on=on?[...new Set([...c.on,id])]:c.on.filter(x=>x!==id);
   if(S.cfg){if(!on)for(const s of Object.values(c.plan))for(const k in s){const i=s[k].indexOf(id);if(i<0)continue;const e=E(id),r=pick(e.m+':'+e.p,c.on,s[k]);r?s[k].splice(i,1,r.id):s[k].splice(i,1)}
-    dr=null;saveCfg();$('sub').textContent=tw(128,c.on.length)}else $('eqn').textContent=eqSum();keep()}
+    dr=null;saveCfg();render()}else $('eqn').textContent=eqSum();keep()}
 const X={
+km(b){KF.m=b.dataset.v;render();scrollTo(0,0)},kav(b){KF.av=+b.dataset.v;render()},kgo(b){KF.goal=+b.dataset.v;render()},
+async kgem(){const ny=KF.m==='ny',n=KF.name.trim(),c=KF.club.trim(),k=KF.code.toUpperCase().replace(/[^A-Z0-9]/g,'');
+  if(ny&&!c){$('kfclub').focus();return toast(tw(245))}if(!ny&&k.length!==8){$('kfcode').focus();return toast(tw(246))}if(!n){$('kfname').focus();return toast(tw(244))}
+  if(!db||!FB.klub)return toast(tw(226));const m={name:n,avatarId:KF.av,weeklyGoal:KF.goal,hide:KF.hide};kWait=true;render();
+  try{if(ny)await FB.klub.opret(c,Intl.DateTimeFormat().resolvedOptions().timeZone||'Europe/Copenhagen',m);else await FB.klub.join(k,m);KF.m='';scrollTo(0,0)}catch(e){kfejl(e)}kWait=false;render()},
+kma(b){kset({avatarId:+b.dataset.v})},kmg(b){kset({weeklyGoal:+b.dataset.v})},
+kre(b){const a=S.kb.acts?.find(x=>x.id===b.dataset.v);if(!a)return;const r=b.dataset.r,me=S.kb.me;FB.klub.reager(S.kb.id,a.id,a.reactions?.[me]===r?null:r).catch(kfejl)},
+async kdel(){const c=S.kb.club,t=tw(265,c.name,c.code,location.origin+location.pathname);if(navigator.share)try{return await navigator.share({text:t})}catch(e){if(e.name==='AbortError')return}try{await navigator.clipboard.writeText(t);toast(tw(266))}catch{toast(tw(164))}},
+kja(){$('dg').close();const f=kYes;kYes=null;f?.()},
+kfj(b){const u=b.dataset.v,n=esc(S.kb.members[u].name);kask(tw(271,n),tw(272,n),tw(271,n),()=>FB.klub.fjern(S.kb.id,u).catch(kfejl))},
+kfo(){const b=S.kb,o=Object.entries(b.members).filter(([u])=>u!==b.me).sort((x,y)=>x[1].joinedAt-y[1].joinedAt),l=!o.length;
+  kask(tw(268),tw(l?270:269),tw(268),async()=>{const c=b.id;kStop?.();kStop=kId=null;try{await FB.klub.forlad(c,l&&b.club.ownerId===b.me?{sidste:true,kode:b.club.code}:b.club.ownerId===b.me?{arving:o[0][0]}:{})}catch(e){klyt(c);kfejl(e)}})},
+async kgl(){try{await FB.klub.glem()}catch(e){kfejl(e)}},
 // Google-login. Er kontoen brugt før, lægges denne telefons træninger oveni, og den gemte opsætning beholdes
-async kind(){try{const v=await FB.google();if(v==='skiftet'){for(const w of Object.values(S.W))S.q['workouts/'+w.id]=w;if(S.cfg){S.q['config/main']=S.cfg;S.blind=true}keep();location.reload()}else{render();toast(tw(225))}}
+async kind(){try{const v=await FB.google();if(v==='skiftet'){for(const w of Object.values(S.W))S.q['workouts/'+w.id]=w;if(S.cfg){S.q['config/main']=S.cfg;S.blind=true}S.kq={};S.kb=null;delete S.kl;keep();location.reload()}else{render();toast(tw(225))}}
   catch(e){if(!/closed|cancelled/.test(e?.code||''))toast(tw(e?.code==='auth/network-request-failed'?226:227))}},
-async kud(){if(Object.keys(S.q).length)return toast(tw(228));await FB.ud();try{localStorage.removeItem(K)}catch{}location.reload()},
+async kud(){if(Object.keys({...S.q,...S.kq}).length)return toast(tw(228));await FB.ud();try{localStorage.removeItem(K)}catch{}location.reload()},
 lang(b){setL(+b.dataset.v);if(S.cfg){S.cfg.lang=LG;saveCfg()}bh='';render()},
 info(b){info(b.dataset.v)},
 stp(b){const i=+b.dataset.v;STP.off=false;STP.pin=i;STP.s=calm.matches?TM[i+1]-.01:TM[i];lab3();step()},
 stpl(){if(STP.off)STP.off=false;else if(STP.pin>=0)STP.pin=-1;else STP.off=true;lab3()},luk(){$('dg').close()},
 kmo(b){S.cm=(S.cm||0)+ +b.dataset.v;S.ks=null;render()},ksel(b){S.ks=S.ks===b.dataset.v?null:b.dataset.v;render()},
-kp(b){const k=b.dataset.v,p=S.cfg.pause||[];S.cfg.pause=p.includes(k)?p.filter(x=>x!==k):[...p,k];saveCfg();render()},
+kp(b){const k=b.dataset.v,p=S.cfg.pause||[];S.cfg.pause=p.includes(k)?p.filter(x=>x!==k):[...p,k];saveCfg();kpause();render()},
 tab(b){S.tab=b.dataset.v;S.cm=0;S.ks=null;swap=null;render();scrollTo(0,0)},day(b){S.day=+b.dataset.v;dr=null;render()},len(b){S.len=b.dataset.v;dr=null;render()},
 lens(b){S.cfg.lens[b.dataset.d]=b.dataset.v;S.len=null;dr=null;saveCfg();render()},
 open(b){const a=A(),v=+b.dataset.v;if(S.act){if(a.open===v)return;a.open=v}else a.open=a.open===v?-1:v;swap=null;render();if(S.act)scrollTo(0,0);else if(a.open===v){const y=$('e'+v).getBoundingClientRect().top+scrollY-12;scrollTo({top:y,behavior:calm.matches?'auto':'smooth'})}},
@@ -823,8 +965,8 @@ fin(){const a=S.act,items=a.items.map(i=>({ex:i.ex,sets:i.sets.filter(s=>s.ok).m
   if(!items.length)return toast(tw(154));
   const pr=items.filter(i=>{const e=E(i.ex),h=wl().map(w=>w.items.find(y=>y.ex===i.ex)).filter(Boolean);return h.length&&sc(e,best(e,i))>Math.max(...h.map(y=>sc(e,best(e,y))))}).map(i=>E(i.ex).n);
   const w={id:a.id,at:a.start,end:Date.now(),split:a.split,day:a.day,len:a.len||'m',items},ns=items.reduce((c,i)=>c+i.sets.length,0);
-  S.W[w.id]=w;S.act=null;S.day=S.len=null;dr=null;rest(0);S.tab='frem';S.sx=items[0].ex;put('workouts/'+w.id,w);render();scrollTo(0,0);
-  toast(pr.length?tw(167,ns,pr.join(', ')):tw(168,ns),()=>{delete S.W[w.id];put('workouts/'+w.id,null);S.act=a;S.tab='traen';render()})},
+  S.W[w.id]=w;S.act=null;S.day=S.len=null;dr=null;rest(0);S.tab='frem';S.sx=items[0].ex;put('workouts/'+w.id,w);toClub(w,pr.length>0);render();scrollTo(0,0);
+  toast(pr.length?tw(167,ns,pr.join(', ')):tw(168,ns),()=>{delete S.W[w.id];put('workouts/'+w.id,null);kdel(w.id);S.act=a;S.tab='traen';render()})},
 drop(){const a=S.act;S.act=null;dr=null;rest(0);render();toast(tw(155),()=>{S.act=a;render()})},
 undo(){$('ts').hidden=true;const u=undoFn;undoFn=null;u?.()},t30(){if(T)rest(T-Date.now()+30000)},tx(){rest(0)},
 slut(){const n=nxt();if(!n)return;const a=A();if(a.open!==n.x){a.open=n.x;render()}X.ck({dataset:n})},
@@ -839,7 +981,7 @@ sw(b){S.setup.week=+b.dataset.v;render()},sl(b){S.setup.len=b.dataset.v;render()
 go(){const s=S.setup;if(!s.on.length)return toast(tw(161));const c={split:s.week===6?3:2,lang:LG,week:s.week,lens:Array(s.week).fill(s.len),sets:3,rest:90,on:s.on,custom:s.custom,mx:8};S.cfg=c;c.plan=make(c);S.blind=conf===null;S.setup=null;S.tab='traen';dr=null;saveCfg();render();scrollTo(0,0);if(!db)connect()},
 cadd(){const n=$('cn').value.trim(),m=$('cm').value;if(!n)return $('cn').focus();const c=S.cfg||S.setup;c.custom??=[];const id='egen'+Date.now();c.custom.push({id,n,m,p:'egen',inc:2.5,lo:8,hi:12,u:'kg'});eqSet(id,true);render();toast(tw(166,n))},
 all(){all=true;render()},wm(b){S.wm=b.dataset.v;render()},mw(b){S.mw=+b.dataset.v;render()},
-delw(b){const w=S.W[b.dataset.v];delete S.W[w.id];dr=null;put('workouts/'+w.id,null);render();toast(tw(162),()=>{S.W[w.id]=w;dr=null;put('workouts/'+w.id,w);render()})},
+delw(b){const w=S.W[b.dataset.v];delete S.W[w.id];dr=null;put('workouts/'+w.id,null);const kb=kdel(w.id);render();toast(tw(162),()=>{kb();S.W[w.id]=w;dr=null;put('workouts/'+w.id,w);render()})},
 async csv(){const q=s=>/[;"\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s,r=[tw(169)];for(const w of wl().reverse())for(const i of w.items)i.sets.forEach((s,j)=>r.push([new Date(w.at).toLocaleDateString('sv-SE'),DN[w.split]?.[w.day]||'',q(E(i.ex).n),j+1,f(s.kg),s.reps].join(';')));
   try{await navigator.clipboard.writeText(r.join('\n'));toast(tw(163))}catch{toast(tw(164))}}
 };
@@ -847,10 +989,13 @@ $('dg').addEventListener('click',e=>{if(e.target===$('dg')){const q=$('dg').getB
 document.addEventListener('click',ev=>{const b=ev.target.closest('[data-a]');if(b&&!b.disabled)X[b.dataset.a](b)});
 document.addEventListener('input',ev=>{const t=ev.target,d=t.dataset;if(!d.i)return;t.classList.remove('err');const it=A().items[d.x],s=it.sets[d.j],v=num(t.value);s[d.i]=d.i==='reps'&&v!=null?Math.round(v):v;
   if(d.i==='kg')it.sets.forEach((y,j)=>{if(j>+d.j&&!y.ok){y.kg=v;$(`k-${d.x}-${j}`).value=f(v)}});keep()});
+document.addEventListener('input',ev=>{const t=ev.target,k=t.dataset.k;if(k&&k in KF)KF[k]=t.type==='checkbox'?t.checked:t.value});
 document.addEventListener('focusin',ev=>{if(ev.target.dataset?.i||ev.target.dataset?.h)setTimeout(()=>ev.target.select?.(),0)});
 document.addEventListener('toggle',ev=>{const w=ev.target.dataset?.w;if(w)opened[w]=ev.target.open},true);
 document.addEventListener('change',ev=>{const t=ev.target,d=t.dataset;
-  if(d.c)eqSet(d.c,t.checked);else if(t.id==='sx'){S.sx=t.value;t.blur();render()}
+  if(d.k==='mname'){const n=t.value.trim();if(n&&n!==S.kb?.members?.[S.kb.me]?.name)kset({name:n});else t.value=S.kb?.members?.[S.kb.me]?.name||''}
+  else if(d.k==='mhide'){if(S.kl)FB.klub.skjul(S.kl.clubId,t.checked).catch(kfejl)}
+  else if(d.c)eqSet(d.c,t.checked);else if(t.id==='sx'){S.sx=t.value;t.blur();render()}
   else if(d.add!==undefined&&t.value){pd(S.cfg.split,d.add).push(t.value);dr=null;t.blur();saveCfg();render()}
   else if(d.h){const w=S.W[d.w],s=w.items[d.x].sets[d.j],v=num(t.value);if(v==null||(d.h==='reps'&&v<1))return t.value=f(s[d.h]);s[d.h]=d.h==='reps'?Math.round(v):v;dr=null;put('workouts/'+w.id,w);toast(tw(165))}});
 mig(S.cfg);{const n=(navigator.language||'').toLowerCase();setL(S.lang??(S.cfg||/^(da|nb|nn|no)/.test(n)?0:n.startsWith('sv')?2:1))}
